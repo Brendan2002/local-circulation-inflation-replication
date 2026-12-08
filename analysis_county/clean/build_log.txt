@@ -1,0 +1,7 @@
+FDIC SOD 2019 rows: 86392; counties with branches: 3202
+Dollar-store points: 36751 ({'dollar_general': 20533, 'dollar_tree_us': 9137, 'family_dollar_us': 7081}); unmatched to a county: 0
+Holmes stores: 3176; supercenters: 1980
+SNAP: counties with usable 1:1 county codes in both years: 2443
+v2 file: rows with % change <= -100 (impossible, set missing): 10
+Corr(DIA Feb2022 CC rate, v2-implied 2022 CC rate) = 0.623, n=2849; means {'cc_2202': 3.85, 'cc_2022_v2': 4.69}
+Corr(auto 60+ Feb2020 [COVID file], Feb2022 [DIA]) = 0.722; means {'autoC_2002': 4.58, 'auto_2202': 4.34}

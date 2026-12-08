@@ -1,0 +1,7 @@
+,p_retail_local,p_small_emp,p_comm_bank,p_nonemp,p_neg_dollar,p_neg_supercenter
+p_retail_local,1.0,0.63,0.304,0.334,-0.109,0.241
+p_small_emp,0.63,1.0,0.289,0.403,-0.133,0.215
+p_comm_bank,0.304,0.289,1.0,-0.018,-0.39,-0.029
+p_nonemp,0.334,0.403,-0.018,1.0,0.143,0.151
+p_neg_dollar,-0.109,-0.133,-0.39,0.143,1.0,0.03
+p_neg_supercenter,0.241,0.215,-0.029,0.151,0.03,1.0

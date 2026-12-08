@@ -1,0 +1,19 @@
+,0
+r_loc,0.48
+r_chain,0.14
+sd_local_share,0.1268272712168343
+r_bar,0.3918512755453318
+d_retention_per_SD,0.04312127221372365
+d_local_income_per_dollar_per_SD,0.11659286254428851
+cpi_logpts_2021_23,11.731680910582638
+cushion_logpts_low (0.25),0.3419575649552537
+cushion_logpts_central (0.35),0.47874059093735516
+cushion_logpts_high (0.50),0.6839151299105074
+semi_elast_pp_per_logpt,-0.02174071995110988
+semi_elast_se,0.004993206482825929
+sd_dcc,1.905317474572756
+SESOI_dcc_conventional: 0.1 SD of outcome,0.1905317474572756
+SESOI_dcc_conventional: 0.2 SD of outcome,0.3810634949145512
+"SESOI_dcc_theory chain, spend share low (0.25)",0.007434403654855637
+"SESOI_dcc_theory chain, spend share central (0.35)",0.010408165116797891
+"SESOI_dcc_theory chain, spend share high (0.50)",0.014868807309711273

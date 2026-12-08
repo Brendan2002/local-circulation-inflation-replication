@@ -1,0 +1,86 @@
+alt proxy corr with original:
+                          p_retail_local  ...  p_retail_local_emp_exfr
+p_retail_local                    1.000  ...                    0.807
+p_retail_local_emp                0.891  ...                    0.901
+p_retail_local_exfr               0.887  ...                    0.825
+p_retail_local_emp_exfr           0.807  ...                    1.000
+
+[4 rows x 4 columns]
+main (unweighted, all) p_retail_local {'n': 2958, 'G': 51, 'beta': np.float64(0.1323), 'se_cluster': np.float64(0.0742), 'p_cluster': np.float64(0.0806), 'p_wcb': np.float64(0.1201), 'se_conley100': np.float64(0.0606), 'se_conley200': np.float64(0.0639), 'p_conley100': np.float64(0.0291), 'p_conley200': np.float64(0.0384)}
+main (unweighted, all) composite {'n': 2928, 'G': 49, 'beta': np.float64(0.0595), 'se_cluster': np.float64(0.0558), 'p_cluster': np.float64(0.2915), 'p_wcb': np.float64(0.2936), 'se_conley100': np.float64(0.0666), 'se_conley200': np.float64(0.0518), 'p_conley100': np.float64(0.3715), 'p_conley200': np.float64(0.2507)}
+main (unweighted, all) p_retail_local_emp {'n': 2958, 'G': 51, 'beta': np.float64(0.0618), 'se_cluster': np.float64(0.0678), 'p_cluster': np.float64(0.3664), 'p_wcb': np.float64(0.3832), 'se_conley100': np.float64(0.0603), 'se_conley200': np.float64(0.0482), 'p_conley100': np.float64(0.3056), 'p_conley200': np.float64(0.1999)}
+main (unweighted, all) p_retail_local_exfr {'n': 2958, 'G': 51, 'beta': np.float64(0.0877), 'se_cluster': np.float64(0.0587), 'p_cluster': np.float64(0.1416), 'p_wcb': np.float64(0.1701), 'se_conley100': np.float64(0.0574), 'se_conley200': np.float64(0.0571), 'p_conley100': np.float64(0.1262), 'p_conley200': np.float64(0.1244)}
+main (unweighted, all) p_retail_local_emp_exfr {'n': 2958, 'G': 51, 'beta': np.float64(0.0192), 'se_cluster': np.float64(0.0547), 'p_cluster': np.float64(0.7268), 'p_wcb': np.float64(0.7429), 'se_conley100': np.float64(0.0577), 'se_conley200': np.float64(0.0443), 'p_conley100': np.float64(0.7393), 'p_conley200': np.float64(0.6643)}
+main (unweighted, all) p_small_emp {'n': 2959, 'G': 51, 'beta': np.float64(-0.0369), 'se_cluster': np.float64(0.0638), 'p_cluster': np.float64(0.5652), 'p_wcb': np.float64(0.5808), 'se_conley100': np.float64(0.0652), 'se_conley200': np.float64(0.061), 'p_conley100': np.float64(0.5709), 'p_conley200': np.float64(0.5448)}
+main (unweighted, all) p_comm_bank {'n': 2950, 'G': 51, 'beta': np.float64(-0.057), 'se_cluster': np.float64(0.0645), 'p_cluster': np.float64(0.3815), 'p_wcb': np.float64(0.3992), 'se_conley100': np.float64(0.0613), 'se_conley200': np.float64(0.0667), 'p_conley100': np.float64(0.3525), 'p_conley200': np.float64(0.3932)}
+main (unweighted, all) p_nonemp {'n': 2959, 'G': 51, 'beta': np.float64(0.003), 'se_cluster': np.float64(0.0505), 'p_cluster': np.float64(0.9523), 'p_wcb': np.float64(0.9555), 'se_conley100': np.float64(0.054), 'se_conley200': np.float64(0.0532), 'p_conley100': np.float64(0.9551), 'p_conley200': np.float64(0.9545)}
+main (unweighted, all) p_neg_dollar {'n': 2959, 'G': 51, 'beta': np.float64(0.1068), 'se_cluster': np.float64(0.0806), 'p_cluster': np.float64(0.1912), 'p_wcb': np.float64(0.2241), 'se_conley100': np.float64(0.0769), 'se_conley200': np.float64(0.0785), 'p_conley100': np.float64(0.1647), 'p_conley200': np.float64(0.1735)}
+main (unweighted, all) p_neg_supercenter {'n': 2937, 'G': 49, 'beta': np.float64(-0.002), 'se_cluster': np.float64(0.0606), 'p_cluster': np.float64(0.9736), 'p_wcb': np.float64(0.977), 'se_conley100': np.float64(0.0663), 'se_conley200': np.float64(0.046), 'p_conley100': np.float64(0.9758), 'p_conley200': np.float64(0.9651)}
+R4 population-weighted p_retail_local {'n': 2958, 'G': 51, 'beta': np.float64(-0.0161), 'se_cluster': np.float64(0.0265), 'p_cluster': np.float64(0.5455), 'p_wcb': np.float64(0.5783), 'se_conley100': np.float64(0.0277), 'se_conley200': np.float64(0.029), 'p_conley100': np.float64(0.5605), 'p_conley200': np.float64(0.5779)}
+R4 population-weighted composite {'n': 2928, 'G': 49, 'beta': np.float64(-0.0498), 'se_cluster': np.float64(0.0278), 'p_cluster': np.float64(0.0801), 'p_wcb': np.float64(0.1136), 'se_conley100': np.float64(0.0308), 'se_conley200': np.float64(0.03), 'p_conley100': np.float64(0.1065), 'p_conley200': np.float64(0.0975)}
+R4 population-weighted p_retail_local_emp {'n': 2958, 'G': 51, 'beta': np.float64(-0.0838), 'se_cluster': np.float64(0.0368), 'p_cluster': np.float64(0.027), 'p_wcb': np.float64(0.051), 'se_conley100': np.float64(0.0379), 'se_conley200': np.float64(0.0383), 'p_conley100': np.float64(0.027), 'p_conley200': np.float64(0.0286)}
+R4 population-weighted p_retail_local_exfr {'n': 2958, 'G': 51, 'beta': np.float64(-0.0388), 'se_cluster': np.float64(0.0263), 'p_cluster': np.float64(0.1465), 'p_wcb': np.float64(0.1821), 'se_conley100': np.float64(0.03), 'se_conley200': np.float64(0.0305), 'p_conley100': np.float64(0.1957), 'p_conley200': np.float64(0.2034)}
+R4 population-weighted p_retail_local_emp_exfr {'n': 2958, 'G': 51, 'beta': np.float64(-0.0957), 'se_cluster': np.float64(0.0367), 'p_cluster': np.float64(0.012), 'p_wcb': np.float64(0.0235), 'se_conley100': np.float64(0.0397), 'se_conley200': np.float64(0.0375), 'p_conley100': np.float64(0.016), 'p_conley200': np.float64(0.0106)}
+R4 population-weighted p_small_emp {'n': 2959, 'G': 51, 'beta': np.float64(-0.101), 'se_cluster': np.float64(0.0336), 'p_cluster': np.float64(0.0042), 'p_wcb': np.float64(0.014), 'se_conley100': np.float64(0.037), 'se_conley200': np.float64(0.0355), 'p_conley100': np.float64(0.0063), 'p_conley200': np.float64(0.0045)}
+R4 population-weighted p_comm_bank {'n': 2950, 'G': 51, 'beta': np.float64(-0.0886), 'se_cluster': np.float64(0.0324), 'p_cluster': np.float64(0.0087), 'p_wcb': np.float64(0.013), 'se_conley100': np.float64(0.0331), 'se_conley200': np.float64(0.0316), 'p_conley100': np.float64(0.0075), 'p_conley200': np.float64(0.0051)}
+R4 population-weighted p_nonemp {'n': 2959, 'G': 51, 'beta': np.float64(-0.0028), 'se_cluster': np.float64(0.0211), 'p_cluster': np.float64(0.8951), 'p_wcb': np.float64(0.914), 'se_conley100': np.float64(0.0219), 'se_conley200': np.float64(0.0183), 'p_conley100': np.float64(0.8984), 'p_conley200': np.float64(0.8782)}
+R4 population-weighted p_neg_dollar {'n': 2959, 'G': 51, 'beta': np.float64(0.0501), 'se_cluster': np.float64(0.0586), 'p_cluster': np.float64(0.3968), 'p_wcb': np.float64(0.4262), 'se_conley100': np.float64(0.0541), 'se_conley200': np.float64(0.0539), 'p_conley100': np.float64(0.3541), 'p_conley200': np.float64(0.3525)}
+R4 population-weighted p_neg_supercenter {'n': 2937, 'G': 49, 'beta': np.float64(0.0037), 'se_cluster': np.float64(0.0419), 'p_cluster': np.float64(0.9306), 'p_wcb': np.float64(0.9355), 'se_conley100': np.float64(0.0386), 'se_conley200': np.float64(0.0357), 'p_conley100': np.float64(0.9242), 'p_conley200': np.float64(0.9181)}
+R5 pop >= 10,000 p_retail_local {'n': 2420, 'G': 51, 'beta': np.float64(-0.0364), 'se_cluster': np.float64(0.0472), 'p_cluster': np.float64(0.4449), 'p_wcb': np.float64(0.4647), 'se_conley100': np.float64(0.0437), 'se_conley200': np.float64(0.0441), 'p_conley100': np.float64(0.4054), 'p_conley200': np.float64(0.41)}
+R5 pop >= 10,000 composite {'n': 2407, 'G': 49, 'beta': np.float64(-0.032), 'se_cluster': np.float64(0.0455), 'p_cluster': np.float64(0.4848), 'p_wcb': np.float64(0.5093), 'se_conley100': np.float64(0.0491), 'se_conley200': np.float64(0.0398), 'p_conley100': np.float64(0.5148), 'p_conley200': np.float64(0.4211)}
+R5 pop >= 10,000 p_retail_local_emp {'n': 2420, 'G': 51, 'beta': np.float64(-0.0431), 'se_cluster': np.float64(0.0531), 'p_cluster': np.float64(0.4204), 'p_wcb': np.float64(0.4287), 'se_conley100': np.float64(0.0484), 'se_conley200': np.float64(0.045), 'p_conley100': np.float64(0.3724), 'p_conley200': np.float64(0.3379)}
+R5 pop >= 10,000 p_retail_local_exfr {'n': 2420, 'G': 51, 'beta': np.float64(-0.0435), 'se_cluster': np.float64(0.0389), 'p_cluster': np.float64(0.269), 'p_wcb': np.float64(0.2836), 'se_conley100': np.float64(0.0426), 'se_conley200': np.float64(0.0363), 'p_conley100': np.float64(0.3068), 'p_conley200': np.float64(0.2304)}
+R5 pop >= 10,000 p_retail_local_emp_exfr {'n': 2420, 'G': 51, 'beta': np.float64(-0.0531), 'se_cluster': np.float64(0.0455), 'p_cluster': np.float64(0.2487), 'p_wcb': np.float64(0.2621), 'se_conley100': np.float64(0.0456), 'se_conley200': np.float64(0.0409), 'p_conley100': np.float64(0.2441), 'p_conley200': np.float64(0.1935)}
+R5 pop >= 10,000 p_small_emp {'n': 2420, 'G': 51, 'beta': np.float64(-0.0328), 'se_cluster': np.float64(0.0363), 'p_cluster': np.float64(0.3694), 'p_wcb': np.float64(0.3672), 'se_conley100': np.float64(0.0468), 'se_conley200': np.float64(0.0242), 'p_conley100': np.float64(0.4834), 'p_conley200': np.float64(0.1747)}
+R5 pop >= 10,000 p_comm_bank {'n': 2420, 'G': 51, 'beta': np.float64(0.0087), 'se_cluster': np.float64(0.0505), 'p_cluster': np.float64(0.8637), 'p_wcb': np.float64(0.8719), 'se_conley100': np.float64(0.0517), 'se_conley200': np.float64(0.0485), 'p_conley100': np.float64(0.8662), 'p_conley200': np.float64(0.8574)}
+R5 pop >= 10,000 p_nonemp {'n': 2420, 'G': 51, 'beta': np.float64(0.0335), 'se_cluster': np.float64(0.037), 'p_cluster': np.float64(0.3687), 'p_wcb': np.float64(0.3747), 'se_conley100': np.float64(0.0449), 'se_conley200': np.float64(0.0398), 'p_conley100': np.float64(0.4546), 'p_conley200': np.float64(0.3991)}
+R5 pop >= 10,000 p_neg_dollar {'n': 2420, 'G': 51, 'beta': np.float64(0.0404), 'se_cluster': np.float64(0.0517), 'p_cluster': np.float64(0.4388), 'p_wcb': np.float64(0.4407), 'se_conley100': np.float64(0.0696), 'se_conley200': np.float64(0.0678), 'p_conley100': np.float64(0.5623), 'p_conley200': np.float64(0.5516)}
+R5 pop >= 10,000 p_neg_supercenter {'n': 2407, 'G': 49, 'beta': np.float64(-0.0453), 'se_cluster': np.float64(0.0426), 'p_cluster': np.float64(0.2932), 'p_wcb': np.float64(0.2876), 'se_conley100': np.float64(0.0429), 'se_conley200': np.float64(0.0384), 'p_conley100': np.float64(0.2913), 'p_conley200': np.float64(0.238)}
+                   sample              proxy  ...  p_romano_wolf     n
+0  main (unweighted, all)     p_retail_local  ...         0.6523  2928
+1  main (unweighted, all)        p_small_emp  ...         0.9280  2928
+2  main (unweighted, all)        p_comm_bank  ...         0.9260  2928
+3  main (unweighted, all)           p_nonemp  ...         0.9280  2928
+4  main (unweighted, all)       p_neg_dollar  ...         0.6678  2928
+5  main (unweighted, all)  p_neg_supercenter  ...         0.9915  2928
+
+[6 rows x 8 columns]
+                   sample              proxy  ...  p_romano_wolf     n
+0  R4 population-weighted     p_retail_local  ...         0.9410  2928
+1  R4 population-weighted        p_small_emp  ...         0.0495  2928
+2  R4 population-weighted        p_comm_bank  ...         0.0845  2928
+3  R4 population-weighted           p_nonemp  ...         0.9860  2928
+4  R4 population-weighted       p_neg_dollar  ...         0.9410  2928
+5  R4 population-weighted  p_neg_supercenter  ...         0.9860  2928
+
+[6 rows x 8 columns]
+             sample              proxy  ...  p_romano_wolf     n
+0  R5 pop >= 10,000     p_retail_local  ...         0.8639  2407
+1  R5 pop >= 10,000        p_small_emp  ...         0.8639  2407
+2  R5 pop >= 10,000        p_comm_bank  ...         0.8639  2407
+3  R5 pop >= 10,000           p_nonemp  ...         0.8639  2407
+4  R5 pop >= 10,000       p_neg_dollar  ...         0.8639  2407
+5  R5 pop >= 10,000  p_neg_supercenter  ...         0.8639  2407
+
+[6 rows x 8 columns]
+eigen [2.177 1.426 0.888 0.613 0.534 0.361] Meff Nyholt 5.61 Li-Ji 5.0
+n_metro_counties                       1107.0000
+n_cbsas                                 369.0000
+sd_total                                  2.0991
+sd_within_state                           1.4987
+share_var_within                          0.5097
+states_with_1_cbsa                        3.0000
+states                                   51.0000
+median_cbsas_per_state                    7.0000
+partial_corr_irpd_p_retail_local         -0.0510
+partial_corr_irpd_p_small_emp            -0.0639
+partial_corr_irpd_p_comm_bank             0.0205
+partial_corr_irpd_p_nonemp               -0.0262
+partial_corr_irpd_p_neg_dollar            0.0379
+partial_corr_irpd_p_neg_supercenter       0.0367
+irpd_coef_per_pp                          0.0042
+irpd_se                                   0.0287
+irpd_mde80_per_pp                         0.0804
+sd_residualized_irpd                      1.4702
+mde80_per_withinSD                        0.1183
+dtype: float64

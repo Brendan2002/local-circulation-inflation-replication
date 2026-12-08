@@ -1,0 +1,1 @@
+Nyholt Meff=5.61; Li-Ji Meff=5.00; eigenvalues=[2.177, 1.426, 0.888, 0.613, 0.534, 0.361]

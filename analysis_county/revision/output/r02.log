@@ -1,0 +1,98 @@
+N persons: 722157 states: 51
+y weak_circ_index A: 0.541 0.351
+y weak_circ_index B: 0.165 0.254
+y weak_circ_index C: 0.287 0.36
+y sh_lt20_all A: -0.268 0.484
+y sh_lt20_all B: -0.248 0.35
+y sh_lt20_all C: -0.135 0.437
+y sh_lt500_all A: -0.267 0.377
+y sh_lt500_all B: -0.325 0.272
+y sh_lt500_all C: -0.273 0.395
+y sh_lt20_retail A: -0.059 0.255
+y sh_lt20_retail B: -0.082 0.197
+y sh_lt20_retail C: -0.307 0.285
+y sh_lt500_retail A: 0.264 0.302
+y sh_lt500_retail B: -0.026 0.219
+y sh_lt500_retail C: -0.36 0.37
+y nonemp_per1k A: -0.274 0.319
+y nonemp_per1k B: 0.023 0.17
+y nonemp_per1k C: 0.149 0.334
+y sh_gm_retail A: 0.763 0.28
+y sh_gm_retail B: 0.325 0.247
+y sh_gm_retail C: 0.761 0.477
+y sh_wcs_retail A: 0.658 0.311
+y sh_wcs_retail B: 0.209 0.253
+y sh_wcs_retail C: 0.406 0.513
+y_very weak_circ_index A: 0.185 0.209
+y_very weak_circ_index B: -0.0 0.18
+y_very weak_circ_index C: 0.585 0.279
+y_very sh_lt20_all A: -0.011 0.33
+y_very sh_lt20_all B: 0.038 0.281
+y_very sh_lt20_all C: -0.265 0.312
+y_very sh_lt500_all A: -0.022 0.26
+y_very sh_lt500_all B: 0.007 0.218
+y_very sh_lt500_all C: -0.181 0.255
+y_very sh_lt20_retail A: -0.08 0.178
+y_very sh_lt20_retail B: -0.122 0.143
+y_very sh_lt20_retail C: -0.602 0.203
+y_very sh_lt500_retail A: 0.115 0.23
+y_very sh_lt500_retail B: -0.003 0.182
+y_very sh_lt500_retail C: -0.527 0.238
+y_very nonemp_per1k A: -0.096 0.154
+y_very nonemp_per1k B: 0.003 0.116
+y_very nonemp_per1k C: -0.2 0.238
+y_very sh_gm_retail A: 0.234 0.242
+y_very sh_gm_retail B: -0.107 0.213
+y_very sh_gm_retail C: 0.332 0.337
+y_very sh_wcs_retail A: 0.142 0.234
+y_very sh_wcs_retail B: -0.142 0.197
+y_very sh_wcs_retail C: 0.091 0.339
+   outcome            proxy hyp_sign                                                 spec   beta     se      p       n   G  p_holm
+0        y  weak_circ_index        +           A: state FE + week FE (no indiv. controls)  0.541  0.351  0.130  722157  51   0.778
+1        y  weak_circ_index        +                B: + individual controls (and x post)  0.165  0.254  0.519  722157  51   1.000
+2        y  weak_circ_index        +  C: B + state SES x post + region x post (S4 analog)  0.287  0.360  0.429  722157  51   1.000
+3        y      sh_lt20_all        -           A: state FE + week FE (no indiv. controls) -0.268  0.484  0.582  722157  51   1.000
+4        y      sh_lt20_all        -                B: + individual controls (and x post) -0.248  0.350  0.483  722157  51   1.000
+5        y      sh_lt20_all        -  C: B + state SES x post + region x post (S4 analog) -0.135  0.437  0.759  722157  51   1.000
+6        y     sh_lt500_all        -           A: state FE + week FE (no indiv. controls) -0.267  0.377  0.482  722157  51   1.000
+7        y     sh_lt500_all        -                B: + individual controls (and x post) -0.325  0.272  0.237  722157  51   1.000
+8        y     sh_lt500_all        -  C: B + state SES x post + region x post (S4 analog) -0.273  0.395  0.492  722157  51   1.000
+9        y   sh_lt20_retail        -           A: state FE + week FE (no indiv. controls) -0.059  0.255  0.819  722157  51   1.000
+10       y   sh_lt20_retail        -                B: + individual controls (and x post) -0.082  0.197  0.680  722157  51   1.000
+11       y   sh_lt20_retail        -  C: B + state SES x post + region x post (S4 analog) -0.307  0.285  0.286  722157  51   1.000
+12       y  sh_lt500_retail        -           A: state FE + week FE (no indiv. controls)  0.264  0.302  0.386  722157  51   1.000
+13       y  sh_lt500_retail        -                B: + individual controls (and x post) -0.026  0.219  0.906  722157  51   1.000
+14       y  sh_lt500_retail        -  C: B + state SES x post + region x post (S4 analog) -0.360  0.370  0.335  722157  51   1.000
+15       y     nonemp_per1k        -           A: state FE + week FE (no indiv. controls) -0.274  0.319  0.395  722157  51   1.000
+16       y     nonemp_per1k        -                B: + individual controls (and x post)  0.023  0.170  0.892  722157  51   1.000
+17       y     nonemp_per1k        -  C: B + state SES x post + region x post (S4 analog)  0.149  0.334  0.658  722157  51   1.000
+18       y     sh_gm_retail        +           A: state FE + week FE (no indiv. controls)  0.763  0.280  0.009  722157  51   0.070
+19       y     sh_gm_retail        +                B: + individual controls (and x post)  0.325  0.247  0.194  722157  51   1.000
+20       y     sh_gm_retail        +  C: B + state SES x post + region x post (S4 analog)  0.761  0.477  0.117  722157  51   0.938
+21       y    sh_wcs_retail        +           A: state FE + week FE (no indiv. controls)  0.658  0.311  0.039  722157  51   0.276
+22       y    sh_wcs_retail        +                B: + individual controls (and x post)  0.209  0.253  0.412  722157  51   1.000
+23       y    sh_wcs_retail        +  C: B + state SES x post + region x post (S4 analog)  0.406  0.513  0.433  722157  51   1.000
+24  y_very  weak_circ_index        +           A: state FE + week FE (no indiv. controls)  0.185  0.209  0.381  722157  51   1.000
+25  y_very  weak_circ_index        +                B: + individual controls (and x post) -0.000  0.180  1.000  722157  51   1.000
+26  y_very  weak_circ_index        +  C: B + state SES x post + region x post (S4 analog)  0.585  0.279  0.041  722157  51   0.249
+27  y_very      sh_lt20_all        -           A: state FE + week FE (no indiv. controls) -0.011  0.330  0.972  722157  51   1.000
+28  y_very      sh_lt20_all        -                B: + individual controls (and x post)  0.038  0.281  0.893  722157  51   1.000
+29  y_very      sh_lt20_all        -  C: B + state SES x post + region x post (S4 analog) -0.265  0.312  0.399  722157  51   1.000
+30  y_very     sh_lt500_all        -           A: state FE + week FE (no indiv. controls) -0.022  0.260  0.933  722157  51   1.000
+31  y_very     sh_lt500_all        -                B: + individual controls (and x post)  0.007  0.218  0.975  722157  51   1.000
+32  y_very     sh_lt500_all        -  C: B + state SES x post + region x post (S4 analog) -0.181  0.255  0.483  722157  51   1.000
+33  y_very   sh_lt20_retail        -           A: state FE + week FE (no indiv. controls) -0.080  0.178  0.654  722157  51   1.000
+34  y_very   sh_lt20_retail        -                B: + individual controls (and x post) -0.122  0.143  0.397  722157  51   1.000
+35  y_very   sh_lt20_retail        -  C: B + state SES x post + region x post (S4 analog) -0.602  0.203  0.005  722157  51   0.037
+36  y_very  sh_lt500_retail        -           A: state FE + week FE (no indiv. controls)  0.115  0.230  0.620  722157  51   1.000
+37  y_very  sh_lt500_retail        -                B: + individual controls (and x post) -0.003  0.182  0.988  722157  51   1.000
+38  y_very  sh_lt500_retail        -  C: B + state SES x post + region x post (S4 analog) -0.527  0.238  0.031  722157  51   0.217
+39  y_very     nonemp_per1k        -           A: state FE + week FE (no indiv. controls) -0.096  0.154  0.536  722157  51   1.000
+40  y_very     nonemp_per1k        -                B: + individual controls (and x post)  0.003  0.116  0.981  722157  51   1.000
+41  y_very     nonemp_per1k        -  C: B + state SES x post + region x post (S4 analog) -0.200  0.238  0.404  722157  51   1.000
+42  y_very     sh_gm_retail        +           A: state FE + week FE (no indiv. controls)  0.234  0.242  0.338  722157  51   1.000
+43  y_very     sh_gm_retail        +                B: + individual controls (and x post) -0.107  0.213  0.617  722157  51   1.000
+44  y_very     sh_gm_retail        +  C: B + state SES x post + region x post (S4 analog)  0.332  0.337  0.329  722157  51   1.000
+45  y_very    sh_wcs_retail        +           A: state FE + week FE (no indiv. controls)  0.142  0.234  0.548  722157  51   1.000
+46  y_very    sh_wcs_retail        +                B: + individual controls (and x post) -0.142  0.197  0.474  722157  51   1.000
+47  y_very    sh_wcs_retail        +  C: B + state SES x post + region x post (S4 analog)  0.091  0.339  0.791  722157  51   1.000

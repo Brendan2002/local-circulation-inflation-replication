@@ -1,0 +1,16 @@
+Study 2 base: (3142, 66)
+QCEW counties: 3273 suppressed rows: 4174
+BEA counties: 3115
+g_wk_priv_21_23      n= 3121 mean=   9.80 sd=  5.92 p1=  -5.39 p99=  25.24
+g_wk_ret_21_23       n= 3059 mean=   6.88 sd=  6.76 p1= -10.49 p99=  25.37
+g_wk_food_21_23      n= 2315 mean=  10.53 sd=  7.58 p1=  -8.00 p99=  30.41
+g_wk_priv_19_23      n= 3122 mean=  20.52 sd=  7.14 p1=  -0.09 p99=  41.26
+g_bill_priv_21_23    n= 3121 mean=  14.29 sd= 10.57 p1= -11.35 p99=  44.88
+g_wk_priv_17_19      n= 3123 mean=   6.28 sd=  4.87 p1=  -5.73 p99=  21.49
+g_pcpi_19_23         n= 3088 mean=  24.38 sd=  7.32 p1=   9.59 p99=  51.90
+d_nfpi_19_23         n= 3088 mean=   1.15 sd=  3.90 p1=  -6.97 p99=  13.74
+d_nfpi_21_23         n= 3088 mean=  -0.21 sd=  3.16 p1=  -6.32 p99=   9.88
+rg_wk_priv_21_23     n= 1151 mean=  -0.73 sd=  5.02 p1= -12.53 p99=  14.32
+rg_pcpi_19_23        n= 1117 mean=   7.72 sd=  4.72 p1=  -2.84 p99=  21.37
+irpd_g_21_23 summary (check units %): {'count': 1154.0, 'mean': 10.34, 'std': 2.08, 'min': 4.96, '25%': 8.71, '50%': 10.33, '75%': 11.82, 'max': 18.94}
+final: (3142, 142)
