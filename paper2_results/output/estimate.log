@@ -1,0 +1,18 @@
+                                        label      beta        se         p    p_holm  tost_equivalent     n
+0  HA1 primary (pop-weighted, baseline level)  0.684033  0.165092  0.000135  0.000270            False  3091
+1     HB1 primary (pop-weighted, with Bartik)  1.109272  0.304860  0.000659  0.000659            False  3055
+{
+ "bea_scheme_units": 3110,
+ "bea_units_ex_CT": 3102,
+ "raw_2007_counties": 3138,
+ "N_HA1_bea": 3091,
+ "N_HB1_bea": 3055,
+ "N_HA1_raw": 3067,
+ "N_HB1_raw": 3032,
+ "top50_units": 404,
+ "energy_drop_units": 604,
+ "shale_units": 447,
+ "peak_0910_flag": 407,
+ "sector_swing_flag": 1566,
+ "saiz_units": 755
+}

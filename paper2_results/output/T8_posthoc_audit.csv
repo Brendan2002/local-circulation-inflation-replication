@@ -1,0 +1,4 @@
+study,family,label,beta,se,ci95_lo,ci95_hi,n,sd_exposure
+B,"robustness (POST-HOC, after results; audit M2)","HB1 primary specification (reference, reproduced)",1.109272219350899,0.3048598834109338,0.4966333468541796,1.7219110918476184,3055,3.630099636567375
+B,"robustness (POST-HOC, after results; audit M2)",HB1 + ln 2007 QCEW private employment (baseline-level analog),-0.0341365875358313,0.436788851386928,-0.9118966471371251,0.8436234720654626,3055,3.630099636567375
+B,"robustness (POST-HOC, after results; audit M2)",HB1 + 2007 QCEW private employment per 100 residents,0.3469826589419719,0.3914207455649765,-0.4396067786440694,1.1335720965280132,3055,3.630099636567375

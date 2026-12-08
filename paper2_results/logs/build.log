@@ -1,0 +1,11 @@
+{'cb_branches': 36390, 'other_branches': 60883, 'unmatched': 1, 'n_fin': 8715} 3138
+raw (3138, 225) bea (3110, 226)
+                 count
+E1              3110.0
+E2              3110.0
+E3              3107.0
+B2              3107.0
+d_ho            3099.0
+pct_priv_07_10  3087.0
+d_pes_07_14     3105.0
+d_exit_07_19    3006.0

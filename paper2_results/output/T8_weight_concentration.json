@@ -1,0 +1,9 @@
+{
+ "n": 3055,
+ "kish_effective_n": 275.8838396182515,
+ "weight_share_top10_counties": 0.12671450360536618,
+ "top50_flag_column": "cbsa07 in top-50 by 2007 pop (as 04_estimate.py)",
+ "weight_share_top50_cbsa": 0.5383737120122958,
+ "n_top50_units": 402,
+ "corr_ln_qcew_priv07_ln_pop07": 0.9706597007065392
+}

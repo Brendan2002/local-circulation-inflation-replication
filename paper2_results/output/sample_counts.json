@@ -1,0 +1,15 @@
+{
+ "bea_scheme_units": 3110,
+ "bea_units_ex_CT": 3102,
+ "raw_2007_counties": 3138,
+ "N_HA1_bea": 3091,
+ "N_HB1_bea": 3055,
+ "N_HA1_raw": 3067,
+ "N_HB1_raw": 3032,
+ "top50_units": 404,
+ "energy_drop_units": 604,
+ "shale_units": 447,
+ "peak_0910_flag": 407,
+ "sector_swing_flag": 1566,
+ "saiz_units": 755
+}

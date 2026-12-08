@@ -1,0 +1,5 @@
+outcome,national_start,national_end,national_change,margin_25pct,source
+prop_emp_share_2007_14,19.192931860042986,21.301461878717653,2.108530018674667,0.5271325046686668,BEA CAEMP25N US (GeoFIPS 00000) line60/line10
+prop_emp_share_2007_22,19.192931860042986,24.794061437945416,5.60112957790243,1.4002823944756075,BEA CAEMP25N US (GeoFIPS 00000) line60/line10
+exit_rate_2007_19,10.584,8.539,-2.045,0.51125,Census BDS 2022 economy-wide bds2022.csv estabs_exit_rate
+exit_rate_2007_22,10.584,9.631,-0.9529999999999994,0.23824999999999985,Census BDS 2022 economy-wide bds2022.csv estabs_exit_rate
