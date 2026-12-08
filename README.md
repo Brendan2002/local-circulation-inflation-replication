@@ -1,5 +1,9 @@
 # Replication files: Does Local Economic Circulation Cushion Households Against Inflation?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24963387.svg)](https://doi.org/10.5281/zenodo.24963387)
+
+Cite this package: Couzens, B. (2026). Replication package (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24963388 (all versions: https://doi.org/10.5281/zenodo.24963387). The Paper 2 plan is registered on OSF: https://osf.io/yxkvr.
+
 Brendan Couzens (2026). *Does Local Economic Circulation Cushion Households Against Inflation? County Evidence on Financial Distress and Local Income, 2021–2023.* Working paper, not peer reviewed.
 
 - Author: Brendan Couzens, independent researcher, Connecticut, USA · hello@brendancouzens.com · ORCID [0009-0008-6313-1266](https://orcid.org/0009-0008-6313-1266)
