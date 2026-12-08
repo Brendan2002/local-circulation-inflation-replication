@@ -374,7 +374,7 @@ During the preparation of this work, I used generative AI tools, operating under
 
 ## Data Availability
 
-All data used in this study are publicly available from the sources listed in Appendix A. Code and data will be deposited in a public repository upon publication [repository URL placeholder].
+All data used in this study are publicly available from the sources listed in Appendix A. Code, cleaned analysis datasets, estimates, and the analysis plans are available at https://github.com/Brendan2002/local-circulation-inflation-replication. Raw source files are not redistributed because of their size; each is listed with its download URL in the repository's raw/SOURCES.md files.
 
 ## Conflict of Interest
 
