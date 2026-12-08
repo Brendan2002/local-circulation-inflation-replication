@@ -1,0 +1,13 @@
+{
+  "title": "Replication package: Does the Local Multiplier Explain Why Inflation Feels the Way It Does? (Paper 1) and the frozen Paper 2 analysis plan",
+  "upload_type": "software",
+  "description": "Replication code, derived data and manuscript for Paper 1 (county local-circulation proxies and 2021–23 inflation distress), plus the frozen analysis plan for Paper 2 (local ownership and county resilience from the Great Recession to 2022), which is registered on OSF at https://osf.io/yxkvr. Author: Brendan Couzens, independent researcher.",
+  "creators": [
+    {"name": "Couzens, Brendan", "affiliation": "Independent researcher", "orcid": "0009-0008-6313-1266"}
+  ],
+  "license": "MIT",
+  "keywords": ["local economy", "local multiplier", "inflation", "community wealth", "small business", "county data", "replication"],
+  "related_identifiers": [
+    {"identifier": "10.17605/OSF.IO/YXKVR", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}
