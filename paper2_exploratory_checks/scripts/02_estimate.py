@@ -1,4 +1,4 @@
-"""Chapter 9 checks. Usage: python3 02_estimate.py OUT_DIR"""
+"""Exploratory checks. Usage: python3 02_estimate.py DIR (reads DIR/county_frame.csv; civic rows are skipped if it has no Penn State columns)"""
 import os, sys, warnings
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "paper2_results", "scripts"))
 from concurrent.futures import ProcessPoolExecutor
@@ -21,6 +21,8 @@ T = [("0", "Registered result", "d_ho", H, None, 0.684), ("0b", "Registered, hom
      ("C1", "Civic groups per 1,000, 2005", "assn05", BASE, None, -.045), ("C2a", "Social capital index 2005", "sk05", BASE, None, -.094), ("C2b", "Social capital index 2009", "sk09", BASE, None, -.123),
      ("C1 alt", "C1, also controlling 2005-09 homeownership", "assn05", H, None, np.nan), ("C2a alt", "C2 2005, same", "sk05", H, None, np.nan), ("C2b alt", "C2 2009, same", "sk09", H, None, np.nan),
      ("C3", "Registered + civic measures", "d_ho", H + ["assn05", "sk05"], None, .688), ("M1 metro", "Metro counties", "d_ho", H, met, .679), ("M1 nonmetro", "Non-metro counties", "d_ho", H, non, .558)]
+CIVIC = {"assn05", "sk05", "sk09"} <= set(D.columns)
+if not CIVIC: T = [t for t in T if not t[0].startswith("C")]
 def go(t):
     i, lab, y, ct, keep, dr = t; w = None if i == "0c" else "pop07"
     S = A.dropna(subset=list(dict.fromkeys([y, "E1", "pop07"] + ct)))

@@ -1,23 +1,26 @@
-"""Age checks exactly as specified in Paper 2 draft v4 (deviations log, section F, X1-X8). Usage: 04_paper2_v4_spec.py OUT_DIR RAW_DIR
+"""Age checks exactly as specified in Paper 2 draft v4 (deviations log, section F, X1-X8). Usage: 04_paper2_v4_spec.py DIR [RAW_DIR]; RAW_DIR is needed only if DIR/county_frame.csv has no ma07 and d_ma columns
 Median age is interpolated within 18 five-year groups (2007 intercensal; 2022 Vintage 2022), summed to BEA units.
 Draft v4 has N = 3,090 in rows using median age. Leaving out one unit, 15901 (Maui + Kalawao, HI), from those rows gives its sample and figures; "beta" keeps it, "beta_no15901" drops it.
 "All age controls" = median age 2007, householder shares 65+ and 15-34, change in % 65+, change in median age."""
 import ast, importlib.util, os, re, sys
 import numpy as np, pandas as pd
-O, R = sys.argv[1:3]; HERE = os.path.dirname(os.path.abspath(__file__)); sys.argv = [sys.argv[0], O]
+O, R = sys.argv[1], (sys.argv + [None])[2]; HERE = os.path.dirname(os.path.abspath(__file__)); sys.argv = [sys.argv[0], O]
 sp = importlib.util.spec_from_file_location("e", f"{HERE}/02_estimate.py"); e = importlib.util.module_from_spec(sp); sp.loader.exec_module(e)
-src = open(f"{HERE}/../../paper2_results/scripts/03_build_frame.py").read()
-RE = ast.literal_eval(re.search(r"RECODE = (\{.*?\})", src).group(1)); BEA = ast.literal_eval(re.search(r"^BEA = (\{.*?\]\})", src, re.S | re.M).group(1))
-TO = {c: k for k, v in BEA.items() for c in v}; unit = lambda f: TO.get(RE.get(f, f), RE.get(f, f))
-def med(P):
-    P = P[P.sum(axis=1) > 0]; V = P.values; C = V.cumsum(1); half = V.sum(1) / 2; i = (C >= half[:, None]).argmax(1); k = np.arange(len(i))
-    return pd.Series(5.0 * i + 5 * (half - np.where(i > 0, C[k, i - 1], 0)) / V[k, i], P.index)
-a = pd.read_csv(f"{R}/co-est00int-agesex-5yr.csv", dtype=str, encoding="latin1"); a = a[(a.SUMLEV == "050") & (a.SEX == "0")]
-a = a.assign(u=(a.STATE + a.COUNTY).map(unit), g=a.AGEGRP.astype(int), p=pd.to_numeric(a.POPESTIMATE2007)); a = a[a.g > 0]
-G22 = [f"AGE{s}_TOT" for s in ["04", "59", "1014", "1519", "2024", "2529", "3034", "3539", "4044", "4549", "5054", "5559", "6064", "6569", "7074", "7579", "8084", "85PLUS"]]
-c = pd.read_csv(f"{R}/cc-est2022-agesex-all.csv", dtype=str, encoding="latin1"); c = c[(c.SUMLEV == "050") & (c.YEAR == "4")]; c["u"] = (c.STATE + c.COUNTY).map(unit)
-c[G22] = c[G22].apply(pd.to_numeric, errors="coerce")
-A = e.A.copy(); A["ma07"] = med(a.pivot_table(index="u", columns="g", values="p", aggfunc="sum")).reindex(A.index); A["d_ma"] = med(c.groupby("u")[G22].sum()).reindex(A.index) - A.ma07
+A = e.A.copy()
+if 'ma07' not in A:
+    src = open(f"{HERE}/../../paper2_results/scripts/03_build_frame.py").read()
+    RE = ast.literal_eval(re.search(r"RECODE = (\{.*?\})", src).group(1)); BEA = ast.literal_eval(re.search(r"^BEA = (\{.*?\]\})", src, re.S | re.M).group(1))
+    TO = {c: k for k, v in BEA.items() for c in v}; unit = lambda f: TO.get(RE.get(f, f), RE.get(f, f))
+    def med(P):
+        P = P[P.sum(axis=1) > 0]; V = P.values; C = V.cumsum(1); half = V.sum(1) / 2; i = (C >= half[:, None]).argmax(1); k = np.arange(len(i))
+        return pd.Series(5.0 * i + 5 * (half - np.where(i > 0, C[k, i - 1], 0)) / V[k, i], P.index)
+    a = pd.read_csv(f"{R}/co-est00int-agesex-5yr.csv", dtype=str, encoding="latin1"); a = a[(a.SUMLEV == "050") & (a.SEX == "0")]
+    a = a.assign(u=(a.STATE + a.COUNTY).map(unit), g=a.AGEGRP.astype(int), p=pd.to_numeric(a.POPESTIMATE2007)); a = a[a.g > 0]
+    G22 = [f"AGE{s}_TOT" for s in ["04", "59", "1014", "1519", "2024", "2529", "3034", "3539", "4044", "4549", "5054", "5559", "6064", "6569", "7074", "7579", "8084", "85PLUS"]]
+    c = pd.read_csv(f"{R}/cc-est2022-agesex-all.csv", dtype=str, encoding="latin1"); c = c[(c.SUMLEV == "050") & (c.YEAR == "4")]; c["u"] = (c.STATE + c.COUNTY).map(unit)
+    c[G22] = c[G22].apply(pd.to_numeric, errors="coerce")
+    M = pd.DataFrame({"ma07": med(a.pivot_table(index="u", columns="g", values="p", aggfunc="sum"))}); M["d_ma"] = med(c.groupby("u")[G22].sum()).reindex(M.index) - M.ma07
+    M = M.reindex(e.D.index); A = A.join(M)
 RX = []
 for k in range(2, 10): A[f"rx{k}"] = A[f"rucc_{k}"] * A.pct65_07; RX.append(f"rx{k}")
 base, chg = ["ma07", "hs65p", "hs1534"], ["d_pct65", "d_ma"]; H, Q = e.H, e.Q

@@ -22,5 +22,5 @@ N = [c for c in H if c != "pct65_07"]; NQ = [c for c in Q if c != "pct65_07"]
 r("A1 median age replaces 65+ share", "d_ho", N + ["medage09"]); r("A2 shares replace 65+ share", "d_ho", N + B2); r("A4 both replace 65+ share", "d_ho", N + e.A4)
 r("A7 both replace 65+ share", "d_opa", NQ + e.A4); r("A8 both replace 65+ share", "d_opa", NQ + ["medage09"] + B2)
 b = e.D[e.D.cbsa07.notna()].groupby("cbsa07").pop07.sum().nlargest(50).index; small = A[~A.cbsa07.isin(b)]
-for y in ("assn05", "sk05", "sk09"): r("C unweighted", y, BASE, A, None); r("C without 50 largest metros", y, BASE, small)
+for y in ("assn05", "sk05", "sk09") if e.CIVIC else (): r("C unweighted", y, BASE, A, None); r("C without 50 largest metros", y, BASE, small)
 R = pd.DataFrame(rows, columns=["variant", "outcome", "beta", "lo", "hi", "n"]); R.to_csv(f"{sys.argv[1]}/reconcile.csv", index=False); print(R.round(3).to_string())
