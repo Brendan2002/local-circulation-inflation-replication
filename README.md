@@ -18,6 +18,7 @@ Brendan Couzens (2026). *Does Local Economic Circulation Cushion Households Agai
 | `analysis_county/revision/` | Post hoc robustness requested in review (Section 5.3, Tables B3, B6, B7) | Equivalence tests (TOST/SESOI), wild-cluster bootstrap, Conley SEs, Romano–Wolf, alternative proxies, individual-level Household Pulse Survey model |
 | `analysis_study3/` | Income mechanism test (H4), Section 5.4 | Pre-specified analysis plan, scripts, clean dataset, estimates, figures, Walmart event study (exploratory) |
 | `analysis/` | State-level survey analysis (Section 5.5) and M2 velocity context (Appendix A.4) | Scripts, clean state panel, estimates, figures |
+| `paper2_exploratory_checks/` | Paper 2, exploratory checks on homeownership | Aging, civic-group and metro/non-metro checks: scripts, county data, results |
 | `data/` | Appendix A.4 | FRED M2V snapshot (271 quarterly observations, 1959Q1–2026Q3) |
 
 Each analysis folder has `scripts/` (run in numeric order), `clean/` (analysis-ready data), `output/` (estimates as CSV), `figures/`, and `results.md`.
